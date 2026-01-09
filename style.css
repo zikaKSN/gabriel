@@ -1,0 +1,105 @@
+/* Fundo e estilo geral */
+body {
+  background: linear-gradient(to bottom, #ffe6f0, #ffffff);
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Título */
+h1 {
+  color: #ff3399;
+  margin-bottom: 10px;
+}
+
+/* Botão */
+button {
+  background-color: #ff66a3;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #e05592;
+}
+
+/* Declaração */
+#declaracao {
+  margin-top: 30px;
+  font-size: 18px;
+  color: #333;
+  max-width: 600px;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+/* Foto do casal */
+.foto-nos {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border: 4px solid #ff66a3;
+  margin-bottom: 20px;
+  box-shadow: 0 0 15px #ffb3d1;
+}
+
+/* Corações flutuando */
+.heart {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #ff4d88;
+  transform: rotate(45deg);
+  animation: flutuar 10s linear infinite;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #ff4d88;
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -10px;
+  left: 0;
+}
+
+.heart::after {
+  left: -10px;
+  top: 0;
+}
+
+@keyframes flutuar {
+  0% {
+    transform: translateY(100vh) rotate(45deg);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-10vh) rotate(45deg);
+    opacity: 0;
+  }
+}
